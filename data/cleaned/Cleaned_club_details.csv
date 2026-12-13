@@ -1,0 +1,26 @@
+league,club_name,fotmob_team_id,city,country,founded_year
+Premier League,Arsenal,9825,London ,ENG,1886
+Premier League,Liverpool,8650,Liverpool,ENG,1892
+Premier League,Manchester City,8456,Manchester,ENG,1880
+Premier League,Chelsea,8455,London ,ENG,1905
+Premier League,Manchester United,10260,Manchester,ENG,1878
+La Liga,Barcelona,8634,Barcelona,ESP,1899
+La Liga,Real Madrid,8633,Madrid,ESP,1902
+La Liga,Atletico Madrid,9906,Madrid,ESP,1903
+La Liga,Athletic Club,8315,Bilbao,ESP,1898
+La Liga,Villarreal,10205,Villarreal,ESP,1923
+Bundesliga,Bayern Munich,9823,Munich,GER,1900
+Bundesliga,Borussia Dortmund,9789,Dortmund,GER,1909
+Bundesliga,Bayer Leverkusen,8178,Leverkusen,GER,1904
+Bundesliga,RB Leipzig,178475,Leipzig,GER,2004
+Bundesliga,Eintracht Frankfurt,9810,Frankfurt,GER,1899
+Serie A,Inter Milan,8636,Milan,ITA,1908
+Serie A,AC Milan,8564,Milan,ITA,1899
+Serie A,Juventus,9885,Turin,ITA,1897
+Serie A,Napoli,9875,Naples,ITA,1926
+Serie A,Roma,8686,Rome,ITA,1927
+Ligue 1,PSG,9847,Paris,FRA,1970
+Ligue 1,Marseille,8592,Marseille,FRA,1899
+Ligue 1,Monaco,9829,Monaco,FRA,1924
+Ligue 1,Lille,8639,Lille,FRA,1944
+Ligue 1,Lyon,9748,Lyon,FRA,1950

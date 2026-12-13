@@ -1,0 +1,26 @@
+﻿league,club_name,fotmob_team_id,city,country,founded_year,club_value,city_source_path,country_source_path,founded_source_path,status
+Premier League,Arsenal,9825,,ENG,,,,root.country,,OK
+Premier League,Liverpool,8650,,ENG,,,,root.country,,OK
+Premier League,Manchester City,8456,,ENG,,,,root.country,,OK
+Premier League,Chelsea,8455,,ENG,,,,root.country,,OK
+Premier League,Manchester United,10260,,ENG,,,,root.country,,OK
+La Liga,Barcelona,8634,,ESP,,,,root.country,,OK
+La Liga,Real Madrid,8633,,ESP,,,,root.country,,OK
+La Liga,Atletico Madrid,9906,,ESP,,,,root.country,,OK
+La Liga,Athletic Club,8315,,ESP,,,,root.country,,OK
+La Liga,Villarreal,10205,,ESP,,,,root.country,,OK
+Bundesliga,Bayern Munich,9823,,GER,,,,root.country,,OK
+Bundesliga,Borussia Dortmund,9789,,GER,,,,root.country,,OK
+Bundesliga,Bayer Leverkusen,8178,,GER,,,,root.country,,OK
+Bundesliga,RB Leipzig,178475,,GER,,,,root.country,,OK
+Bundesliga,Eintracht Frankfurt,9810,,GER,,,,root.country,,OK
+Serie A,Inter Milan,8636,,ITA,,,,root.country,,OK
+Serie A,AC Milan,8564,,ITA,,,,root.country,,OK
+Serie A,Juventus,9885,,ITA,,,,root.country,,OK
+Serie A,Napoli,9875,,ITA,,,,root.country,,OK
+Serie A,Roma,8686,,ITA,,,,root.country,,OK
+Ligue 1,PSG,9847,,FRA,,,,root.country,,OK
+Ligue 1,Marseille,8592,,FRA,,,,root.country,,OK
+Ligue 1,Monaco,9829,,FRA,,,,root.country,,OK
+Ligue 1,Lille,8639,,FRA,,,,root.country,,OK
+Ligue 1,Lyon,9748,,FRA,,,,root.country,,OK

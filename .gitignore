@@ -1,0 +1,28 @@
+# Windows system files
+desktop.ini
+Thumbs.db
+
+# macOS system files
+.DS_Store
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Python virtual environments
+venv/
+.venv/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# VS Code local settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+~$*

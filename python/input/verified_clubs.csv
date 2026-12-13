@@ -1,0 +1,26 @@
+﻿league,league_id,club,fotmob_team_id,fotmob_name,match_score
+Premier League,47,Arsenal,9825,Arsenal,1.0
+Premier League,47,Liverpool,8650,Liverpool,1.0
+Premier League,47,Manchester City,8456,Manchester City,1.0
+Premier League,47,Chelsea,8455,Chelsea,1.0
+Premier League,47,Manchester United,10260,Manchester United,1.0
+La Liga,87,Barcelona,8634,Barcelona,1.0
+La Liga,87,Real Madrid,8633,Real Madrid,1.0
+La Liga,87,Atletico Madrid,9906,Atlético Madrid,1.0
+La Liga,87,Athletic Club,8315,Athletic Club,1.0
+La Liga,87,Villarreal,10205,Villarreal,1.0
+Bundesliga,54,Bayern Munich,9823,Bayern München,1.0
+Bundesliga,54,Borussia Dortmund,9789,Borussia Dortmund,1.0
+Bundesliga,54,Bayer Leverkusen,8178,Bayer Leverkusen,1.0
+Bundesliga,54,RB Leipzig,178475,RB Leipzig,1.0
+Bundesliga,54,Eintracht Frankfurt,9810,Eintracht Frankfurt,1.0
+Serie A,55,Inter Milan,8636,Inter,1.0
+Serie A,55,AC Milan,8564,Milan,1.0
+Serie A,55,Juventus,9885,Juventus,1.0
+Serie A,55,Napoli,9875,Napoli,1.0
+Serie A,55,Roma,8686,Roma,1.0
+Ligue 1,53,PSG,9847,Paris Saint-Germain,1.0
+Ligue 1,53,Marseille,8592,Marseille,1.0
+Ligue 1,53,Monaco,9829,Monaco,1.0
+Ligue 1,53,Lille,8639,Lille,1.0
+Ligue 1,53,Lyon,9748,Lyon,1.0

@@ -257,6 +257,7 @@ These results could provide an initial reference for identifying high-performing
 ![Club Goal Contributions](screenshots\01_club_goal_contributions.png)
 
 
+
 ### 2. Positional Contribution Analysis
 
 Further analysis of Bayern Munich revealed that its sampled forwards accounted for 70 of the club's 82 recorded goal contributions, representing approximately 85.4% of the total.

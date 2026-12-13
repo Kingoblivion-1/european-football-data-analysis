@@ -254,7 +254,7 @@ Bayern Munich recorded approximately 54.7% more goal contributions than the seco
 
 These results could provide an initial reference for identifying high-performing attacking players for further scouting and recruitment analysis.
 
-![Club Goal Contributions](screenshots\01_club_goal_contributions.png)
+![Club Goal Contributions](screenshots/01_club_goal_contributions.png)
 
 
 

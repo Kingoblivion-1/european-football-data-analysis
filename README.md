@@ -48,7 +48,7 @@ The project uses five core relational tables:
 
 The following diagram illustrates the relational database structure used to integrate league, club, player, season, and performance data.
 
-![Database Entity Relationship Diagram](docs/database_erd.png)
+![Database Entity Relationship Diagram](docs/Database_erd.png)
 
 These tables support relational joins, data validation, and cross-club performance analysis.
 
